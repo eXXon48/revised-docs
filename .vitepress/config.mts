@@ -68,6 +68,7 @@ export default withMermaid(defineConfig({
             { text: 'SDK overview', link: '/develop/sdk/developer-sdk' },
             { text: 'SDK guide', link: '/develop/sdk/guide' },
             { text: 'Package settings', link: '/develop/sdk/config' },
+            { text: 'Data services', link: '/develop/sdk/data-services' },
           ],
         },
       ],
