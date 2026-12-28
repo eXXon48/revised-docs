@@ -61,6 +61,8 @@ Whose data this is: [Traffic sources](/navigation/traffic-sources).
 
 For Revised Relay, the car asks our server for map squares of about 10 km around it and along the route. It does not send its exact position. The request identifies the car, because the service is only for linked cars.
 
+**Revised Relay does not store where you are or where you drive.** The squares are used only to answer the request, and are not saved or linked to your car or account. Details: [Privacy](/navigation/traffic-sources#privacy).
+
 ## Free, without guarantees
 
 The app, the maps and the traffic data are free. They come as they are, without any guarantee that they are complete, correct, current or available. Road signs, traffic rules and what you see on the road always come first. The [Terms of Service](https://cmu-revised.com/terms#free) apply.

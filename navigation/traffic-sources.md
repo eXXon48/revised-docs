@@ -38,6 +38,19 @@ Revised Relay is our server for online traffic. In the app it is the setting **O
 
 The car asks again about every two minutes. How fresh the data are depends on the source.
 
+### Privacy
+
+**Revised Relay does not store where you are or where you drive.**
+
+- Relay uses the map squares only to answer the request. It does not save them, log them or link them to your car or account. It keeps no history of your trips.
+- The car's sign-in is used only to check that the car is linked.
+- The providers below never see your car. Our server asks them for a whole region, city or country, and does not pass on anything about you.
+- Radio traffic (TMC) is only received. The car sends nothing for it.
+
+As with any internet service, server and network logs can hold technical data for a short time, such as the IP address and the time of a request. They do not hold the map squares. See the [Privacy Policy](https://cmu-revised.com/privacy).
+
+### Providers
+
 Relay adapts the data of these providers:
 
 | Country | Providers and licences |

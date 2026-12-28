@@ -12,6 +12,7 @@ Live traffic is not in the public release of Navigation yet. The tables show the
 - **Free.** Traffic costs nothing. There is no subscription.
 - **No guarantees.** The data come from third parties and are passed on as they are. They can be wrong, late, incomplete or missing, and a source can disappear at any time. No jam on the map does not mean that the road is clear.
 - **Only for users of Revised Navigation.** Traffic is made for the app. Revised Relay works only in cars linked to an account. It is not a public API and may not be used in other software or services.
+- **No location history.** Revised Relay does not store where you are or where you drive. See [Privacy](/navigation/traffic-sources#privacy).
 
 Follow the road signs and the traffic rules. Do not rely on this data for your safety. The [Terms of Service](https://cmu-revised.com/terms#free) apply.
 :::
