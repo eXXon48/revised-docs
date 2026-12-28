@@ -20,3 +20,9 @@
 /* on phones keep labels readable: scroll sideways instead of shrinking */
 .vp-doc .mermaid { overflow-x: auto; }
 .vp-doc .mermaid svg { min-width: 560px; }
+
+/* Five menu items do not fit next to the search box on narrow tablets. */
+@media (min-width: 768px) and (max-width: 879px) {
+  .VPNavBarMenuLink { padding: 0 7px !important; }
+  .VPNavBarSearch .DocSearch-Button-Keys { display: none; }
+}
