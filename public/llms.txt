@@ -9,6 +9,11 @@
 - [Install the Store](https://docs.cmu-revised.com/guides/install-store): one-time install from a USB stick, then online through a phone hotspot
 - [Link your car](https://docs.cmu-revised.com/guides/link-car): connect the car to an account
 
+## Navigation
+
+- [Navigation](https://docs.cmu-revised.com/navigation/): the free offline navigation app, what it needs and how to set it up
+- [Traffic coverage](https://docs.cmu-revised.com/navigation/traffic-coverage): places with online traffic; free, without guarantees, only for users of the app
+
 ## Develop
 
 - [Build with an AI agent](https://docs.cmu-revised.com/develop/build-with-ai): what to give a coding agent and what it must never do on a real car

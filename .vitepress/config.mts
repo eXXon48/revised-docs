@@ -37,6 +37,7 @@ export default withMermaid(defineConfig({
     siteTitle: false,
     nav: [
       { text: 'Guides', link: '/guides/update-firmware', activeMatch: '^/guides/' },
+      { text: 'Navigation', link: '/navigation/', activeMatch: '^/navigation/' },
       { text: 'Develop', link: '/develop/', activeMatch: '^/develop/' },
       { text: 'Reference', link: '/research/', activeMatch: '^/research/' },
       { text: 'Store', link: 'https://cmu-revised.com/apps' },
@@ -50,6 +51,15 @@ export default withMermaid(defineConfig({
             { text: 'Prepare a USB stick', link: '/guides/usb-stick' },
             { text: 'Install the Store', link: '/guides/install-store' },
             { text: 'Link your car', link: '/guides/link-car' },
+          ],
+        },
+      ],
+      '/navigation/': [
+        {
+          text: 'Navigation',
+          items: [
+            { text: 'About the app', link: '/navigation/' },
+            { text: 'Traffic coverage', link: '/navigation/traffic-coverage' },
           ],
         },
       ],

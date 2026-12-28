@@ -23,6 +23,9 @@ features:
   - title: Link your car
     details: Connect the car to your account to see which apps fit it.
     link: /guides/link-car
+  - title: Navigation
+    details: Free offline maps and routes on the car's own screen, and where live traffic works.
+    link: /navigation/
   - title: Build with an AI agent
     details: What to give a coding agent and what it must never do on a real car.
     link: /develop/build-with-ai
