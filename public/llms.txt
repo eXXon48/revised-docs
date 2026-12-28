@@ -12,7 +12,8 @@
 ## Navigation
 
 - [Navigation](https://docs.cmu-revised.com/navigation/): the free offline navigation app, what it needs and how to set it up
-- [Traffic coverage](https://docs.cmu-revised.com/navigation/traffic-coverage): places with online traffic; free, without guarantees, only for users of the app
+- [Traffic coverage](https://docs.cmu-revised.com/navigation/traffic-coverage): places with live traffic by radio (TMC) and through Revised Relay; free, without guarantees, only for users of the app
+- [Traffic sources](https://docs.cmu-revised.com/navigation/traffic-sources): whose data the traffic is, with licences
 
 ## Develop
 

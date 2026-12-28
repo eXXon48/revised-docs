@@ -37,27 +37,29 @@ To update the maps, open the installer again with the same card. Only what chang
 Live traffic is not in the public release of Navigation yet. This section describes the coming version.
 :::
 
-Traffic comes from two sources. Both are free, and you can use either one alone.
+Traffic comes in two ways. Both are free, and they work together or alone.
 
-| | Radio traffic | Online traffic |
+| | Radio (TMC) | Revised Relay (online) |
 |---|---|---|
-| Source | Free messages that radio stations send along with FM (RDS-TMC) | Data that road authorities, cities and other providers publish online |
+| Source | Free messages that radio stations send along with FM (RDS-TMC) | Data that road authorities, cities and other providers publish online, passed on by our server |
 | Internet in the car | Not needed | Needed, for example through your phone's hotspot |
-| Where | Austria, Germany, Italy, Slovakia, Slovenia | See [Traffic coverage](/navigation/traffic-coverage) |
+| Where | [Austria, Germany, Italy, Slovakia, Slovenia](/navigation/traffic-coverage#radio-tmc) | [Coverage of Revised Relay](/navigation/traffic-coverage#revised-relay) |
 | Default | On | Off |
 
 To set it up, open the menu on the map and go to **Settings → Traffic**:
 
 - **Live traffic** turns all traffic on or off.
 - **Route around traffic** lets the app choose another way when a road is jammed or closed.
-- **Online traffic** adds the online data. The car must be linked to your account.
+- **Online traffic** turns on Revised Relay. The car must be linked to your account.
 - **Traffic messages** lists what is reported near you.
 
 Radio messages take a few minutes to come in after the car starts.
 
+Whose data this is: [Traffic sources](/navigation/traffic-sources).
+
 ### What the car sends
 
-For online traffic, the car asks our server for map squares of about 10 km around it and along the route. It does not send its exact position. The request identifies the car, because the service is only for linked cars.
+For Revised Relay, the car asks our server for map squares of about 10 km around it and along the route. It does not send its exact position. The request identifies the car, because the service is only for linked cars.
 
 ## Free, without guarantees
 

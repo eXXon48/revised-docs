@@ -1,20 +1,48 @@
 # Traffic coverage
 
-Where [Revised Navigation](/navigation/) has **online traffic**, and what it shows there. Radio traffic does not need the internet and has [its own list of countries](/navigation/#live-traffic).
+Where [Revised Navigation](/navigation/) has live traffic, and what it shows there. Traffic comes [by radio (TMC)](#radio-tmc), without the internet, and online through [Revised Relay](#revised-relay). For whose data this is, see [Traffic sources](/navigation/traffic-sources).
 
 ::: info In development
-Online traffic is not in the public release of Navigation yet. The tables show the state of 28 December 2026.
+Live traffic is not in the public release of Navigation yet. The tables show the state of 28 December 2026.
 :::
 
+## Conditions
+
 ::: warning Free, without guarantees, for Navigation users only
-- **Free.** Online traffic costs nothing. There is no subscription.
+- **Free.** Traffic costs nothing. There is no subscription.
 - **No guarantees.** The data come from third parties and are passed on as they are. They can be wrong, late, incomplete or missing, and a source can disappear at any time. No jam on the map does not mean that the road is clear.
-- **Only for users of Revised Navigation.** The service works in the app, in cars linked to an account. It is not a public API and may not be used in other software or services.
+- **Only for users of Revised Navigation.** Traffic is made for the app. Revised Relay works only in cars linked to an account. It is not a public API and may not be used in other software or services.
 
 Follow the road signs and the traffic rules. Do not rely on this data for your safety. The [Terms of Service](https://cmu-revised.com/terms#free) apply.
 :::
 
-## How to read the tables
+## Radio (TMC)
+
+Traffic messages of these countries work without the internet. They cover jams, closed roads, roadworks and other warnings, mostly on motorways and main roads.
+
+| Country | Stations we heard sending them | In Navigation |
+|---|---|:-:|
+| **Austria** | Hitradio Ö3, FM4, Radio Steiermark, Radio Wien | ✅ |
+| **Germany** | Stations of BR, NDR and SWR | ✅ |
+| **Italy** | Rai Radio 2, Rai Radio 3 | ✅ |
+| **Slovakia** | Rádio Slovensko | ✅ |
+| **Slovenia** | Prvi, Val 202 | ✅ |
+| **Belgium** | VRT Radio 2, RTBF Classic 21 | Planned |
+| **Czechia** | ČRo Radiožurnál | Planned |
+
+Other stations in these countries may send them too. "Planned" means that the messages are on the air, but Navigation does not have the country's location table yet. So far, reception in a car is confirmed in Germany. The other countries were checked with recorded messages.
+
+Not available by radio:
+
+- **Encrypted:** the services we heard in Australia, Brazil and the USA.
+- **Announced, but empty:** France, the Netherlands, Spain, Switzerland.
+- **Nothing heard:** Croatia, Denmark, Estonia, Hungary, Ireland, Latvia, Luxembourg, Poland, Portugal, Sweden, Ukraine, the United Kingdom.
+
+## Revised Relay
+
+Revised Relay is our online service. In the app it is the setting **Online traffic**. It needs the internet in the car.
+
+### How to read the tables
 
 | Mark | Jams | Works and closures |
 |---|---|---|
@@ -24,7 +52,7 @@ Follow the road signs and the traffic rules. Do not rely on this data for your s
 
 Coverage depends on the source. Some report every main street, others only motorways or a few measuring points.
 
-## Europe
+### Europe
 
 | Place | Jams | Works and closures |
 |---|:-:|:-:|
@@ -62,7 +90,7 @@ Coverage depends on the source. Some report every main street, others only motor
 
 Loire-Atlantique in France has warnings only, without jams or works.
 
-## North and South America
+### North and South America
 
 | Place | Jams | Works and closures |
 |---|:-:|:-:|
@@ -77,7 +105,7 @@ Loire-Atlantique in France has warnings only, without jams or works.
 
 Oregon has incident warnings only. Delaware and Florida are connected, but had nothing to report when we checked.
 
-## Asia and Pacific
+### Asia and Pacific
 
 | Place | Jams | Works and closures |
 |---|:-:|:-:|
@@ -87,9 +115,3 @@ Oregon has incident warnings only. Delaware and Florida are connected, but had n
 | **New Zealand** | – | ✅ |
 | **South Korea** | ✅ | – |
 | **Taiwan:** Taipei | ✅ | – |
-
-## Where the data come from
-
-The sources are road authorities, cities and other providers of traffic data. We convert their data to one format and match it to the map. Their names and licences are in the app under **Settings → About → Online traffic**.
-
-The original data belong to their publishers and stay under the publishers' own licences. The rule "only for users of Revised Navigation" is about our service. It does not limit what those licences allow you to do with the original data.

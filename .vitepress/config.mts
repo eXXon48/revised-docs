@@ -60,6 +60,7 @@ export default withMermaid(defineConfig({
           items: [
             { text: 'About the app', link: '/navigation/' },
             { text: 'Traffic coverage', link: '/navigation/traffic-coverage' },
+            { text: 'Traffic sources', link: '/navigation/traffic-sources' },
           ],
         },
       ],
