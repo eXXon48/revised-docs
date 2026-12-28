@@ -59,7 +59,7 @@ Relay adapts the data of these providers:
 | Austria | Stadt Wien, data.wien.gv.at, CC BY 4.0 |
 | Belgium | Vlaams Verkeerscentrum, Meten in Vlaanderen<br>Brussels Mobility, data.mobility.brussels |
 | Brazil | Prefeitura de Niterói, with data of Waze |
-| Canada | DriveBC, Open Government Licence - British Columbia<br>511 Alberta<br>511 New Brunswick<br>Ministère des Transports et de la Mobilité durable du Québec, CC BY 4.0<br>Contains information licensed under the Open Government Licence - Ontario (Ontario 511, 511on.ca) and the Open Government Licence - Toronto |
+| Canada | DriveBC, Open Government Licence - British Columbia<br>511 Alberta<br>511 New Brunswick<br>Ministère des Transports et de la Mobilité durable du Québec, CC BY 4.0<br>Ville de Montréal, CC BY 4.0<br>Contains information licensed under the Open Government Licence - Ontario (Ontario 511, 511on.ca) and the Open Government Licence - Toronto |
 | Costa Rica and Jamaica | Reports of Waze drivers |
 | Cyprus | Public Works Department and Waze reports, traffic4cyprus.org.cy, fixcyprus.cy, CC BY 4.0 |
 | Czechia | City of Brno, data.brno.cz, with data of Waze, CC BY 4.0 |
@@ -80,7 +80,7 @@ Relay adapts the data of these providers:
 | Spain | Dirección General de Tráfico, Open Data Euskadi, Ajuntament de Barcelona, Ajuntament de València, Ayuntamiento de Madrid, CC BY 4.0<br>Servei Català de Trànsit, Generalitat de Catalunya<br>Ayuntamiento de Zaragoza<br>Concello de Vigo |
 | Taiwan | Taipei City Government, data.taipei |
 | United Kingdom | Powered by TfL Open Data. Contains OS data © Crown copyright and database rights 2016 and Geomni UK Map data © and database rights 2019.<br>West Midlands: Transport for West Midlands with data of Waze |
-| United States | Work zones (WZDx) of the departments of transportation of Delaware, Florida, Idaho, Indiana, Kansas, Kentucky, Louisiana, Maine, Maryland, Minnesota, Mississippi, Missouri, New Hampshire, North Dakota, South Dakota, Vermont and Washington<br>Caltrans<br>UDOT<br>Iowa DOT, CC BY 4.0<br>Colorado DOT, cotrip.org<br>Georgia DOT<br>North Carolina DOT<br>Oregon DOT, tripcheck.com<br>Wisconsin DOT<br>Reports of Waze drivers in Arizona, New York, Texas, Pennsylvania, Raleigh NC and Virginia Beach VA |
+| United States | Work zones (WZDx) of the departments of transportation of Delaware, Florida, Idaho, Indiana, Kansas, Kentucky, Louisiana, Maine, Maryland, Minnesota, Mississippi, Missouri, New Hampshire, North Dakota, South Dakota, Vermont and Washington<br>Caltrans<br>UDOT<br>Iowa DOT, CC BY 4.0<br>Colorado DOT, cotrip.org<br>Georgia DOT<br>North Carolina DOT<br>Oregon DOT, tripcheck.com<br>Wisconsin DOT<br>Reports of Waze drivers in Arizona, New York, Texas, Pennsylvania, Detroit MI, Germantown TN, Raleigh NC and Virginia Beach VA |
 
 Some positions: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, ODbL.
 

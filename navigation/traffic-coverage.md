@@ -63,14 +63,14 @@ Coverage depends on the source. Some report every main street, others only motor
 | **Cyprus** | ✅ | ✅ |
 | **Czechia:** Brno | ✅ | – |
 | **Denmark** | 🟡 | ✅ |
-| **Finland** | ✅ | – |
+| **Finland** | ✅ | ✅ |
 | **France:** state main roads | ✅ | ✅ |
-| **France:** Bordeaux, Grenoble, Nantes, Rennes, Strasbourg | ✅ | – |
+| **France:** Bordeaux, Grenoble | ✅ | ✅ |
+| **France:** Nantes, Rennes, Strasbourg | ✅ | – |
 | **France:** Mayenne | 🟡 | ✅ |
 | **France:** Paris | – | ✅ |
 | **Germany:** motorways | ✅ | ✅ |
-| **Germany:** Hamburg | ✅ | ✅ |
-| **Germany:** Cologne | ✅ | – |
+| **Germany:** Cologne, Hamburg | ✅ | ✅ |
 | **Germany:** Baden-Württemberg | 🟡 | ✅ |
 | **Germany:** Rhineland-Palatinate | – | ✅ |
 | **Germany:** Aachen, Berlin, Bochum, Chemnitz, Duisburg, Frankfurt, Freiburg, Ingolstadt, Leipzig, Munich, Rostock, Stuttgart | – | ✅ |
@@ -83,7 +83,7 @@ Coverage depends on the source. Some report every main street, others only motor
 | **Netherlands** | ✅ | ✅ |
 | **Poland:** Gdynia | ✅ | – |
 | **Spain:** main roads | ✅ | ✅ |
-| **Spain:** Barcelona, Madrid, Valencia, Vigo | ✅ | – |
+| **Spain:** Barcelona, Madrid, Valencia, Vigo | ✅ | ✅ |
 | **Spain:** Basque Country, Catalonia | 🟡 | ✅ |
 | **Spain:** Zaragoza | – | 🟡 |
 | **United Kingdom:** London | 🟡 | ✅ |
@@ -95,12 +95,13 @@ Loire-Atlantique in France has warnings only, without jams or works.
 
 | Place | Jams | Works and closures |
 |---|:-:|:-:|
-| **Brazil:** Niterói | 🟡 | ✅ |
-| **Canada:** Alberta, British Columbia, New Brunswick, Ontario, Quebec | – | ✅ |
+| **Brazil:** Niterói | ✅ | ✅ |
+| **Canada:** Alberta, British Columbia, New Brunswick, Ontario, Quebec with Montreal | – | ✅ |
 | **Costa Rica** | ✅ | ✅ |
-| **Jamaica** | 🟡 | ✅ |
+| **Jamaica** | ✅ | ✅ |
 | **USA:** New York State, Philadelphia area, Raleigh | ✅ | ✅ |
 | **USA:** Texas, Virginia Beach | ✅ | 🟡 |
+| **USA:** Detroit area, Germantown (Tennessee) | ✅ | – |
 | **USA:** Arizona | 🟡 | ✅ |
 | **USA:** California, Colorado, Georgia, Idaho, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Minnesota, Mississippi, Missouri, New Hampshire, North Carolina, North Dakota, South Dakota, Utah, Vermont, Washington, Wisconsin | – | ✅ |
 
@@ -115,4 +116,4 @@ Oregon has incident warnings only. Delaware and Florida are connected, but had n
 | **Hong Kong** | ✅ | – |
 | **New Zealand** | – | ✅ |
 | **South Korea** | ✅ | – |
-| **Taiwan:** Taipei | ✅ | – |
+| **Taiwan:** Taipei | ✅ | ✅ |
