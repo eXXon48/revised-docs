@@ -61,6 +61,7 @@ Relay adapts the data of these providers:
 | Brazil | Prefeitura de Niterói, with data of Waze |
 | Canada | DriveBC, Open Government Licence - British Columbia<br>511 Alberta<br>511 New Brunswick<br>Ministère des Transports et de la Mobilité durable du Québec, CC BY 4.0<br>Ville de Montréal, CC BY 4.0<br>Contains information licensed under the Open Government Licence - Ontario (Ontario 511, 511on.ca) and the Open Government Licence - Toronto |
 | Costa Rica and Jamaica | Reports of Waze drivers |
+| Croatia | Hrvatske autoceste<br>Hrvatske ceste and Autocesta Zagreb - Macelj, Open Licence of the Republic of Croatia ([Otvorena dozvola](https://data.gov.hr/otvorena-dozvola))<br>All through [promet-info.hr](https://www.promet-info.hr), adapted, updated every 5 to 10 minutes |
 | Cyprus | Public Works Department and Waze reports, traffic4cyprus.org.cy, fixcyprus.cy, CC BY 4.0 |
 | Czechia | City of Brno, data.brno.cz, with data of Waze, CC BY 4.0 |
 | Denmark | Vejdirektoratet |
@@ -95,6 +96,7 @@ Where no licence is named, the publisher's own terms apply.
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ·
 [CC BY 3.0 DE](https://creativecommons.org/licenses/by/3.0/de/) ·
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) ·
+[Otvorena dozvola (Croatia)](https://data.gov.hr/otvorena-dozvola) ·
 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) ·
 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) ·
 [Datenlizenz Deutschland Namensnennung 2.0](https://www.govdata.de/dl-de/by-2-0) ·

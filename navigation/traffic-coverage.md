@@ -61,6 +61,7 @@ Coverage depends on the source. Some report every main street, others only motor
 | **Austria:** Vienna | – | ✅ |
 | **Belgium:** Flanders | ✅ | ✅ |
 | **Belgium:** Brussels | – | ✅ |
+| **Croatia:** motorways and state roads | ✅ | ✅ |
 | **Cyprus** | ✅ | ✅ |
 | **Czechia:** Brno | ✅ | – |
 | **Denmark** | 🟡 | ✅ |
