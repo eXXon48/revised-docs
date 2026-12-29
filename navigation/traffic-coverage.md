@@ -107,6 +107,8 @@ Loire-Atlantique in France has warnings only, without jams or works.
 
 Oregon has incident warnings only. Delaware and Florida are connected, but had nothing to report when we checked.
 
+Virginia is missing on purpose, apart from Virginia Beach. The state shares its traffic data for free, but its agreement holds the developer liable, with no upper limit, for third-party claims over an alleged breach, and leaves disputes to the courts of Virginia. That is more than a free app can sign.
+
 ### Asia and Pacific
 
 | Place | Jams | Works and closures |
