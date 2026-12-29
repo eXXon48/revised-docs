@@ -3,7 +3,7 @@
 Where [Revised Navigation](/navigation/) has live traffic, and what it shows there. Traffic comes [by radio (TMC)](#radio-tmc), without the internet, and online through [Revised Relay](#revised-relay). For whose data this is, see [Traffic sources](/navigation/traffic-sources).
 
 ::: info In development
-Live traffic is not in the public release of Navigation yet. The tables show the state of 28 December 2026.
+Live traffic is not in the public release of Navigation yet. The tables show the state of 29 December 2026.
 :::
 
 ## Conditions
@@ -57,6 +57,7 @@ Coverage depends on the source. Some report every main street, others only motor
 
 | Place | Jams | Works and closures |
 |---|:-:|:-:|
+| **Austria:** motorways | ✅ | ✅ |
 | **Austria:** Vienna | – | ✅ |
 | **Belgium:** Flanders | ✅ | ✅ |
 | **Belgium:** Brussels | – | ✅ |
@@ -66,7 +67,7 @@ Coverage depends on the source. Some report every main street, others only motor
 | **Finland** | ✅ | ✅ |
 | **France:** state main roads | ✅ | ✅ |
 | **France:** Bordeaux, Grenoble | ✅ | ✅ |
-| **France:** Nantes, Rennes, Strasbourg | ✅ | – |
+| **France:** Lyon, Nantes, Rennes, Strasbourg | ✅ | – |
 | **France:** Mayenne | 🟡 | ✅ |
 | **France:** Paris | – | ✅ |
 | **Germany:** motorways | ✅ | ✅ |
@@ -82,10 +83,14 @@ Coverage depends on the source. Some report every main street, others only motor
 | **Luxembourg:** motorways | ✅ | ✅ |
 | **Netherlands** | ✅ | ✅ |
 | **Poland:** Gdynia | ✅ | – |
+| **Slovenia** | ✅ | ✅ |
 | **Spain:** main roads | ✅ | ✅ |
 | **Spain:** Barcelona, Madrid, Valencia, Vigo | ✅ | ✅ |
 | **Spain:** Basque Country, Catalonia | 🟡 | ✅ |
 | **Spain:** Zaragoza | – | 🟡 |
+| **Sweden:** Stockholm, Gothenburg | ✅ | ✅ |
+| **Sweden:** other state roads | – | ✅ |
+| **Switzerland:** motorways | ✅ | ✅ |
 | **United Kingdom:** London | 🟡 | ✅ |
 | **United Kingdom:** West Midlands | ✅ | – |
 
@@ -99,11 +104,11 @@ Loire-Atlantique in France has warnings only, without jams or works.
 | **Canada:** Alberta, British Columbia, New Brunswick, Ontario, Quebec with Montreal | – | ✅ |
 | **Costa Rica** | ✅ | ✅ |
 | **Jamaica** | ✅ | ✅ |
-| **USA:** New York State, Philadelphia area, Raleigh | ✅ | ✅ |
+| **USA:** New York State, Ohio, Philadelphia area, Raleigh, Washington State | ✅ | ✅ |
 | **USA:** Texas, Virginia Beach | ✅ | 🟡 |
 | **USA:** Detroit area, Germantown (Tennessee) | ✅ | – |
 | **USA:** Arizona | 🟡 | ✅ |
-| **USA:** California, Colorado, Georgia, Idaho, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Minnesota, Mississippi, Missouri, New Hampshire, North Carolina, North Dakota, South Dakota, Utah, Vermont, Washington, Wisconsin | – | ✅ |
+| **USA:** California, Colorado, Georgia, Idaho, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Minnesota, Mississippi, Missouri, New Hampshire, North Carolina, North Dakota, South Dakota, Utah, Vermont, Wisconsin | – | ✅ |
 
 Oregon has incident warnings only. Delaware and Florida are connected, but had nothing to report when we checked.
 
@@ -117,5 +122,6 @@ Virginia is missing on purpose, apart from Virginia Beach. The state shares its 
 | **Australia:** Western Australia | – | ✅ |
 | **Hong Kong** | ✅ | – |
 | **New Zealand** | – | ✅ |
+| **Singapore** | ✅ | ✅ |
 | **South Korea** | ✅ | – |
 | **Taiwan:** Taipei | ✅ | ✅ |

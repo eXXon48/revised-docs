@@ -3,7 +3,7 @@
 [Revised Navigation](/navigation/) gets live traffic in two ways: **by radio (TMC)** and through **Revised Relay**, our online service. This page names the sources of both. For what each place shows, see [Traffic coverage](/navigation/traffic-coverage).
 
 ::: info In development
-Live traffic is not in the public release of Navigation yet. This page describes the coming version, as of 28 December 2026.
+Live traffic is not in the public release of Navigation yet. This page describes the coming version, as of 29 December 2026.
 :::
 
 ::: warning Free, without guarantees, for Navigation users only
@@ -56,7 +56,7 @@ Relay adapts the data of these providers:
 | Country | Providers and licences |
 |---|---|
 | Australia | Transport for NSW, CC BY 4.0<br>Main Roads Western Australia<br>Reports of Waze drivers |
-| Austria | Stadt Wien, data.wien.gv.at, CC BY 4.0 |
+| Austria | ASFINAG, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with additions of ASFINAG, adapted<br>Stadt Wien, data.wien.gv.at, CC BY 4.0 |
 | Belgium | Vlaams Verkeerscentrum, Meten in Vlaanderen<br>Brussels Mobility, data.mobility.brussels |
 | Brazil | Prefeitura de Niterói, with data of Waze |
 | Canada | DriveBC, Open Government Licence - British Columbia<br>511 Alberta<br>511 New Brunswick<br>Ministère des Transports et de la Mobilité durable du Québec, CC BY 4.0<br>Ville de Montréal, CC BY 4.0<br>Contains information licensed under the Open Government Licence - Ontario (Ontario 511, 511on.ca) and the Open Government Licence - Toronto |
@@ -65,8 +65,8 @@ Relay adapts the data of these providers:
 | Czechia | City of Brno, data.brno.cz, with data of Waze, CC BY 4.0 |
 | Denmark | Vejdirektoratet |
 | Finland | Fintraffic / digitraffic.fi, CC BY 4.0 |
-| France | Bison Futé and the Directions interdépartementales des routes, Bordeaux Métropole, Eurométropole de Strasbourg, Département de Loire-Atlantique, Licence Ouverte 2.0<br>Département de la Mayenne with data of Waze, Licence Ouverte<br>Rennes Métropole with data of Autoroutes Trafic, Nantes Métropole, Grenoble (Mobilités M), Ville de Paris, Open Database License (ODbL) |
-| Germany | Die Autobahn GmbH des Bundes<br>Freie und Hansestadt Hamburg, MobiData BW and Digitale Plattform Stadtverkehr Berlin, Stadt Chemnitz, Stadt Frankfurt am Main, Stadt Freiburg im Breisgau, Stadt Leipzig, Landeshauptstadt München, Landesbetrieb Mobilität Rheinland-Pfalz, Datenlizenz Deutschland Namensnennung 2.0 ([govdata.de/dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0))<br>Stadt Köln, Datenlizenz Deutschland Zero 2.0<br>Stadt Ingolstadt, CC BY 4.0<br>Stadt Duisburg, CC BY 3.0 DE<br>Stadt Bochum and Hanse- und Universitätsstadt Rostock, CC0<br>Stadt Stuttgart<br>Stadt Aachen |
+| France | Bison Futé and the Directions interdépartementales des routes, Bordeaux Métropole, Eurométropole de Strasbourg, Département de Loire-Atlantique, Licence Ouverte 2.0<br>Métropole de Lyon, data.grandlyon.com, [Mobility Data Licence](https://data.grandlyon.com/portail/fr/assets/licences/Licence_mobilites_V_02_2021_EN.pdf)<br>Département de la Mayenne with data of Waze, Licence Ouverte<br>Rennes Métropole with data of Autoroutes Trafic, Nantes Métropole, Grenoble (Mobilités M), Ville de Paris, Open Database License (ODbL) |
+| Germany | Die Autobahn GmbH des Bundes, in part through Mobilithek under the [GeoNutzV](https://www.gesetze-im-internet.de/geonutzv/), adapted<br>Freie und Hansestadt Hamburg, MobiData BW and Digitale Plattform Stadtverkehr Berlin, Stadt Chemnitz, Stadt Frankfurt am Main, Stadt Freiburg im Breisgau, Stadt Leipzig, Landeshauptstadt München, Landesbetrieb Mobilität Rheinland-Pfalz, Datenlizenz Deutschland Namensnennung 2.0 ([govdata.de/dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0))<br>Stadt Köln, Datenlizenz Deutschland Zero 2.0<br>Stadt Ingolstadt, CC BY 4.0<br>Stadt Duisburg, CC BY 3.0 DE<br>Stadt Bochum and Hanse- und Universitätsstadt Rostock, CC0<br>Stadt Stuttgart<br>Stadt Aachen |
 | Greece | Attiki Odos and the Hellenic Institute of Transport (CERTH/HIT), data.nap.gov.gr, Open Database License (ODbL) |
 | Hong Kong | Transport Department, data.gov.hk |
 | Iceland | Vegagerðin, the Icelandic Road and Coastal Administration |
@@ -76,11 +76,15 @@ Relay adapts the data of these providers:
 | Netherlands | Nationaal Dataportaal Wegverkeer (NDW) |
 | New Zealand | NZ Transport Agency Waka Kotahi, CC BY 4.0 |
 | Poland | Zarząd Dróg i Zieleni w Gdyni, otwartedane.gdynia.pl, CC BY |
+| Singapore | Contains information from Traffic Speed Bands and Traffic Incidents of the Land Transport Authority, made available under the terms of the [Singapore Open Data Licence version 1.0](https://data.gov.sg/open-data-licence) |
+| Slovenia | National Traffic Management Centre, [nap.si](https://nap.si), CC BY-SA 4.0, adapted |
 | South Korea | National Transport Information Center (ITS), its.go.kr, published by Esri Korea |
 | Spain | Dirección General de Tráfico, Open Data Euskadi, Ajuntament de Barcelona, Ajuntament de València, Ayuntamiento de Madrid, CC BY 4.0<br>Servei Català de Trànsit, Generalitat de Catalunya<br>Ayuntamiento de Zaragoza<br>Concello de Vigo |
+| Sweden | Trafikverket, CC0 |
+| Switzerland | Data source: Federal Roads Office (FEDRO) Traffic Data Platform (TDP). |
 | Taiwan | Taipei City Government, data.taipei |
 | United Kingdom | Powered by TfL Open Data. Contains OS data © Crown copyright and database rights 2016 and Geomni UK Map data © and database rights 2019.<br>West Midlands: Transport for West Midlands with data of Waze |
-| United States | Work zones (WZDx) of the departments of transportation of Delaware, Florida, Idaho, Indiana, Kansas, Kentucky, Louisiana, Maine, Maryland, Minnesota, Mississippi, Missouri, New Hampshire, North Dakota, South Dakota, Vermont and Washington<br>Caltrans<br>UDOT<br>Iowa DOT, CC BY 4.0<br>Colorado DOT, cotrip.org<br>Georgia DOT<br>North Carolina DOT<br>Oregon DOT, tripcheck.com<br>Wisconsin DOT<br>Reports of Waze drivers in Arizona, New York, Texas, Pennsylvania, Detroit MI, Germantown TN, Raleigh NC and Virginia Beach VA |
+| United States | Work zones (WZDx) of the departments of transportation of Delaware, Florida, Idaho, Indiana, Kansas, Kentucky, Louisiana, Maine, Maryland, Minnesota, Mississippi, Missouri, New Hampshire, North Dakota, South Dakota, Vermont and Washington<br>Caltrans<br>UDOT<br>Iowa DOT, CC BY 4.0<br>Colorado DOT, cotrip.org<br>Georgia DOT<br>North Carolina DOT<br>Ohio DOT, ohgo.com<br>Oregon DOT, tripcheck.com<br>Washington State DOT<br>Wisconsin DOT<br>Reports of Waze drivers in Arizona, New York, Texas, Pennsylvania, Detroit MI, Germantown TN, Raleigh NC and Virginia Beach VA |
 
 Some positions: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, ODbL.
 
