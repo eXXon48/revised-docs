@@ -81,7 +81,8 @@ Coverage depends on the source. Some report every main street, others only motor
 | **Germany:** Hamburg | ✅ | ✅ |
 | **Germany:** Baden-Württemberg | 🟡 | ✅ |
 | **Germany:** Rhineland-Palatinate | – | ✅ |
-| **Germany:** Aachen, Berlin, Bochum, Chemnitz, Cologne, Duisburg, Frankfurt, Freiburg, Ingolstadt, Leipzig, Munich, Rostock, Stuttgart | – | ✅ |
+| **Germany:** Berlin | ✅ | ✅ |
+| **Germany:** Aachen, Bochum, Chemnitz, Cologne, Duisburg, Frankfurt, Freiburg, Ingolstadt, Leipzig, Munich, Rostock, Stuttgart | – | ✅ |
 | **Greece:** Athens (Attiki Odos motorway), Thessaloniki | ✅ | – |
 | **Iceland** | – | ✅ |
 | **Italy:** A22 Brenner motorway | ✅ | ✅ |

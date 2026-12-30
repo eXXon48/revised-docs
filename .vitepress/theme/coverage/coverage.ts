@@ -92,12 +92,13 @@ export const COVERAGE: Country[] = [
   ] },
   { name: 'Germany', radio: { stations: 'stations of BR, NDR and SWR', table: 'Location Code List © Bundesanstalt für Straßenwesen, adapted', licence: 'CC BY 4.0' }, places: [
     place('Motorways', 2, 2, 'Germany'), place('Hamburg', 2, 2, [53.55, 9.99]), place('Baden-Württemberg', 1, 2, 'Germany/Baden-Württemberg'), place('Rhineland-Palatinate', 0, 2, 'Germany/Rhineland-Palatinate'),
-    ...([['Aachen', 50.78, 6.08], ['Berlin', 52.52, 13.4], ['Bochum', 51.48, 7.22], ['Chemnitz', 50.83, 12.92], ['Cologne', 50.94, 6.96], ['Duisburg', 51.43, 6.76], ['Frankfurt', 50.11, 8.68], ['Freiburg', 48, 7.85],
+    place('Berlin', 2, 2, [52.52, 13.4]),
+    ...([['Aachen', 50.78, 6.08], ['Bochum', 51.48, 7.22], ['Chemnitz', 50.83, 12.92], ['Cologne', 50.94, 6.96], ['Duisburg', 51.43, 6.76], ['Frankfurt', 50.11, 8.68], ['Freiburg', 48, 7.85],
       ['Ingolstadt', 48.77, 11.43], ['Leipzig', 51.34, 12.37], ['Munich', 48.14, 11.58], ['Rostock', 54.09, 12.13], ['Stuttgart', 48.78, 9.18]] as const).map(([n, lat, lon]) => place(n, 0, 2, [lat, lon])),
   ], sources: [
     src('Die Autobahn GmbH des Bundes', undefined, ['Motorways']), src('Die Autobahn GmbH des Bundes, through Mobilithek', 'GeoNutzV', ['Motorways']),
     src('Freie und Hansestadt Hamburg', DL_BY, ['Hamburg']), src('MobiData BW', DL_BY, ['Baden-Württemberg']), src('Landesbetrieb Mobilität Rheinland-Pfalz', DL_BY, ['Rhineland-Palatinate']),
-    src('Stadt Aachen', undefined, ['Aachen']), src('Digitale Plattform Stadtverkehr Berlin', DL_BY, ['Berlin']), src('Stadt Bochum', 'CC0 1.0', ['Bochum']), src('Stadt Chemnitz', DL_BY, ['Chemnitz']),
+    src('Stadt Aachen', undefined, ['Aachen']), src('Digitale Plattform Stadtverkehr Berlin', DL_BY, ['Berlin']), src('Senatsverwaltung für Mobilität, Verkehr, Klimaschutz und Umwelt Berlin, through Mobilithek, with data of HERE', undefined, ['Berlin'], 'https://mobilithek.info/offers/110000000003490003'), src('Stadt Bochum', 'CC0 1.0', ['Bochum']), src('Stadt Chemnitz', DL_BY, ['Chemnitz']),
     src('Stadt Köln', 'Datenlizenz Deutschland Zero 2.0', ['Cologne']), src('Stadt Duisburg', 'CC BY 3.0 DE', ['Duisburg']), src('Stadt Frankfurt am Main', DL_BY, ['Frankfurt']), src('Stadt Freiburg im Breisgau', DL_BY, ['Freiburg']),
     src('Stadt Ingolstadt', 'CC BY 4.0', ['Ingolstadt']), src('Stadt Leipzig', DL_BY, ['Leipzig']), src('Landeshauptstadt München', DL_BY, ['Munich']),
     src('Hanse- und Universitätsstadt Rostock', 'CC0 1.0', ['Rostock']), src('Stadt Stuttgart', undefined, ['Stuttgart']),
