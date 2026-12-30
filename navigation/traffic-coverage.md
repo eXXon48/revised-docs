@@ -3,7 +3,7 @@
 Where [Revised Navigation](/navigation/) has live traffic, and what it shows there. Traffic comes [by radio (TMC)](#radio-tmc), without the internet, and online through [Revised Relay](#revised-relay). For whose data this is, see [Traffic sources](/navigation/traffic-sources).
 
 ::: info In development
-Live traffic is not in the public release of Navigation yet. The tables show the state of 29 December 2026.
+Live traffic is not in the public release of Navigation yet. The tables show the state of 30 December 2026.
 :::
 
 ## Conditions
@@ -72,10 +72,10 @@ Coverage depends on the source. Some report every main street, others only motor
 | **France:** Mayenne | 🟡 | ✅ |
 | **France:** Paris | – | ✅ |
 | **Germany:** motorways | ✅ | ✅ |
-| **Germany:** Cologne, Hamburg | ✅ | ✅ |
+| **Germany:** Hamburg | ✅ | ✅ |
 | **Germany:** Baden-Württemberg | 🟡 | ✅ |
 | **Germany:** Rhineland-Palatinate | – | ✅ |
-| **Germany:** Aachen, Berlin, Bochum, Chemnitz, Duisburg, Frankfurt, Freiburg, Ingolstadt, Leipzig, Munich, Rostock, Stuttgart | – | ✅ |
+| **Germany:** Aachen, Berlin, Bochum, Chemnitz, Cologne, Duisburg, Frankfurt, Freiburg, Ingolstadt, Leipzig, Munich, Rostock, Stuttgart | – | ✅ |
 | **Greece:** Athens (Attiki Odos motorway), Thessaloniki | ✅ | – |
 | **Iceland** | – | ✅ |
 | **Italy:** A22 Brenner motorway | ✅ | ✅ |
@@ -122,7 +122,8 @@ Virginia is missing on purpose, apart from Virginia Beach. The state shares its 
 | **Australia:** eastern states | 🟡 | ✅ |
 | **Australia:** Western Australia | – | ✅ |
 | **Hong Kong** | ✅ | – |
-| **New Zealand** | – | ✅ |
+| **New Zealand:** Auckland, Wellington | ✅ | ✅ |
+| **New Zealand:** other state highways | – | ✅ |
 | **Singapore** | ✅ | ✅ |
 | **South Korea** | ✅ | – |
 | **Taiwan:** Taipei | ✅ | ✅ |

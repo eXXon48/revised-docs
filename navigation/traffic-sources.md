@@ -3,7 +3,7 @@
 [Revised Navigation](/navigation/) gets live traffic in two ways: **by radio (TMC)** and through **Revised Relay**, our online service. This page names the sources of both. For what each place shows, see [Traffic coverage](/navigation/traffic-coverage).
 
 ::: info In development
-Live traffic is not in the public release of Navigation yet. This page describes the coming version, as of 29 December 2026.
+Live traffic is not in the public release of Navigation yet. This page describes the coming version, as of 30 December 2026.
 :::
 
 ::: warning Free, without guarantees, for Navigation users only
