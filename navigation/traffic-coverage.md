@@ -3,8 +3,14 @@
 Where [Revised Navigation](/navigation/) has live traffic, and what it shows there. Traffic comes [by radio (TMC)](#radio-tmc), without the internet, and online through [Revised Relay](#revised-relay). For whose data this is, see [Traffic sources](/navigation/traffic-sources).
 
 ::: info In development
-Live traffic is not in the public release of Navigation yet. The tables show the state of 30 December 2026.
+Live traffic is not in the public release of Navigation yet. The map and the tables show the state of 30 December 2026.
 :::
+
+## Map
+
+Click a place to see what the car gets there and whose data it is.
+
+<TrafficCoverage />
 
 ## Conditions
 
