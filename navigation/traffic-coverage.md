@@ -72,7 +72,7 @@ Coverage depends on the source. Some report every main street, others only motor
 | **Czechia:** Brno | ✅ | – |
 | **Denmark** | 🟡 | ✅ |
 | **Finland** | ✅ | ✅ |
-| **France:** state main roads | ✅ | ✅ |
+| **France:** motorways and state main roads | ✅ | ✅ |
 | **France:** Bordeaux, Grenoble | ✅ | ✅ |
 | **France:** Lyon, Nantes, Rennes, Strasbourg | ✅ | – |
 | **France:** Mayenne | 🟡 | ✅ |

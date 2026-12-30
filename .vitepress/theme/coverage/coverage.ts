@@ -80,11 +80,12 @@ export const COVERAGE: Country[] = [
   { name: 'Denmark', places: [place('Whole country', 1, 2, 'Denmark')], sources: [src('Vejdirektoratet')] },
   { name: 'Finland', places: [place('Whole country', 2, 2, 'Finland')], sources: [src('Fintraffic / digitraffic.fi', 'CC BY 4.0', undefined, 'https://www.digitraffic.fi')] },
   { name: 'France', places: [
-    place('State main roads', 2, 2, 'France'), place('Bordeaux', 2, 2, [44.84, -0.58]), place('Grenoble', 2, 2, [45.19, 5.72]), place('Lyon', 2, 0, [45.76, 4.84]), place('Nantes', 2, 0, [47.22, -1.55]),
+    place('Motorways and state main roads', 2, 2, 'France'), place('Bordeaux', 2, 2, [44.84, -0.58]), place('Grenoble', 2, 2, [45.19, 5.72]), place('Lyon', 2, 0, [45.76, 4.84]), place('Nantes', 2, 0, [47.22, -1.55]),
     place('Rennes', 2, 0, [48.11, -1.68]), place('Strasbourg', 2, 0, [48.58, 7.75]), place('Mayenne', 1, 2, [48.07, -0.77]), place('Paris', 0, 2, [48.86, 2.35]),
     place('Loire-Atlantique', 0, 0, null, 'Warnings only'),
   ], sources: [
-    src('Bison Futé and the Directions interdépartementales des routes', 'Licence Ouverte 2.0', ['State main roads']), src('Bordeaux Métropole', 'Licence Ouverte 2.0', ['Bordeaux']),
+    src('Bison Futé and the Directions interdépartementales des routes', 'Licence Ouverte 2.0', ['Motorways and state main roads']),
+    src('Bison Futé, with data of the motorway operators, under its licence for real-time traffic data', undefined, ['Motorways and state main roads'], 'https://www.bison-fute.gouv.fr'), src('Bordeaux Métropole', 'Licence Ouverte 2.0', ['Bordeaux']),
     src('Eurométropole de Strasbourg', 'Licence Ouverte 2.0', ['Strasbourg']), src('Département de Loire-Atlantique', 'Licence Ouverte 2.0', ['Loire-Atlantique']),
     src('Métropole de Lyon, data.grandlyon.com', 'Mobility Data Licence', ['Lyon'], 'https://data.grandlyon.com'), src('Département de la Mayenne, with data of Waze, Licence Ouverte', undefined, ['Mayenne']),
     src('Rennes Métropole, with data of Autoroutes Trafic', 'ODbL 1.0', ['Rennes']), src('Nantes Métropole', 'ODbL 1.0', ['Nantes']), src('Mobilités M', 'ODbL 1.0', ['Grenoble']), src('Ville de Paris', 'ODbL 1.0', ['Paris']),
