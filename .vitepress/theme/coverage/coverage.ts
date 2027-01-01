@@ -22,6 +22,7 @@ export type Level = 'none' | 'radio' | 'signs' | 'jams'
 export const LICENCES = {
   'CC BY 4.0': 'https://creativecommons.org/licenses/by/4.0/',
   'CC BY 3.0 DE': 'https://creativecommons.org/licenses/by/3.0/de/',
+  'CC BY-NC 4.0': 'https://creativecommons.org/licenses/by-nc/4.0/',
   'CC BY-SA 4.0': 'https://creativecommons.org/licenses/by-sa/4.0/',
   'CC0 1.0': 'https://creativecommons.org/publicdomain/zero/1.0/',
   'ODbL 1.0': 'https://opendatacommons.org/licenses/odbl/1-0/',
@@ -32,8 +33,11 @@ export const LICENCES = {
   'Mobility Data Licence': 'https://data.grandlyon.com/portail/fr/assets/licences/Licence_mobilites_V_02_2021_EN.pdf',
   'Otvorena dozvola': 'https://data.gov.hr/otvorena-dozvola',
   'Open Government Licence - British Columbia': 'https://www2.gov.bc.ca/gov/content/data/open-data/open-government-licence-bc',
+  'Open Government Licence - Canada': 'https://open.canada.ca/en/open-government-licence-canada',
+  'Open Government Licence - City of Calgary': 'https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa',
   'Open Government Licence - Ontario': 'https://www.ontario.ca/page/open-government-licence-ontario',
   'Open Government Licence - Toronto': 'https://open.toronto.ca/open-data-licence/',
+  'Open Government Data License - Taiwan 1.0': 'https://data.gov.tw/license',
   'Singapore Open Data Licence 1.0': 'https://data.gov.sg/open-data-licence',
 } as const
 export type Licence = keyof typeof LICENCES
@@ -47,10 +51,12 @@ const WORK_ZONES = ['Idaho', 'Indiana', 'Kansas', 'Kentucky', 'Louisiana', 'Main
 
 export const COVERAGE: Country[] = [
   { name: 'Australia', places: [
-    place('New South Wales', 1, 2, 'Australia/New South Wales'), place('Queensland', 1, 2, 'Australia/Queensland'), place('Victoria', 1, 2, 'Australia/Victoria'),
-    place('Western Australia', 0, 2, 'Australia/Western Australia'),
+    place('New South Wales', 1, 2, 'Australia/New South Wales'), place('Queensland', 1, 2, 'Australia/Queensland'), place('Victoria', 2, 2, 'Australia/Victoria'),
+    place('Western Australia', 0, 2, 'Australia/Western Australia'), place('Canberra', 2, 0, [-35.28, 149.13]),
   ], sources: [
     src('Transport for NSW', 'CC BY 4.0', ['New South Wales']), src('Main Roads Western Australia', undefined, ['Western Australia']),
+    src('Transport Victoria, motorways', 'CC BY 4.0', ['Victoria'], 'https://opendata.transport.vic.gov.au/dataset/freeway-travel-time'), src('Transport Victoria, streets', 'CC BY-NC 4.0', ['Victoria'], 'https://opendata.transport.vic.gov.au/dataset/bluetooth-travel-time'),
+    src('Transport Canberra and City Services', 'CC BY 4.0', ['Canberra'], 'https://www.data.act.gov.au/d/cjkg-rvmu'),
     src('Data provided by Waze', undefined, ['New South Wales', 'Queensland', 'Victoria']),
   ] },
   { name: 'Austria', radio: { stations: 'Hitradio Ö3, FM4, Radio Steiermark, Radio Wien', table: 'The Location Code has been provided by ASFINAG' }, places: [
@@ -64,13 +70,14 @@ export const COVERAGE: Country[] = [
     src('Vlaams Verkeerscentrum, Meten in Vlaanderen', undefined, ['Flanders']), src('Brussels Mobility, data.mobility.brussels', undefined, ['Brussels'], 'https://data.mobility.brussels'),
   ] },
   { name: 'Brazil', places: [place('Niterói', 2, 2, [-22.88, -43.1])], sources: [src('Prefeitura de Niterói, with data of Waze')] },
-  { name: 'Canada', places: works('Canada', ['Alberta', 'British Columbia', 'New Brunswick', 'Ontario', 'Quebec']), sources: [
-    src('511 Alberta', undefined, ['Alberta']), src('DriveBC', 'Open Government Licence - British Columbia', ['British Columbia']), src('511 New Brunswick', undefined, ['New Brunswick']),
+  { name: 'Canada', places: [place('Calgary', 2, 2, [51.05, -114.07]), place('Winnipeg', 2, 0, [49.9, -97.14]), ...works('Canada', ['Alberta', 'British Columbia', 'New Brunswick', 'Ontario', 'Quebec'])], sources: [
+    src('Contains information licensed under the Open Government Licence - City of Calgary.', 'Open Government Licence - City of Calgary', ['Calgary']), src('City of Winnipeg. Contains information licensed under the Open Government Licence - Canada.', 'Open Government Licence - Canada', ['Winnipeg']),
+    src('511 Alberta', undefined, ['Alberta', 'Calgary']), src('DriveBC', 'Open Government Licence - British Columbia', ['British Columbia']), src('511 New Brunswick', undefined, ['New Brunswick']),
     src('Contains information licensed under the Open Government Licence - Ontario (Ontario 511, 511on.ca)', 'Open Government Licence - Ontario', ['Ontario']),
     src('Toronto: contains information licensed under the Open Government Licence - Toronto', 'Open Government Licence - Toronto', ['Ontario']),
     src('Ministère des Transports et de la Mobilité durable du Québec', 'CC BY 4.0', ['Quebec']), src('Ville de Montréal', 'CC BY 4.0', ['Quebec']),
   ] },
-  { name: 'Costa Rica', places: [place('Whole country', 2, 2, 'Costa Rica')], sources: [src('Provided by the Comisión Nacional de Emergencias, with data of Waze')] },
+  { name: 'Costa Rica', places: [place('Whole country', 2, 2, 'Costa Rica')], sources: [src('Provided by the Comisión Nacional de Emergencias, with data of Waze', 'CC BY 4.0')] },
   { name: 'Croatia', places: [place('Motorways and state roads', 2, 2, 'Croatia')], sources: [
     src('Hrvatske autoceste, through promet-info.hr', undefined, undefined, 'https://www.promet-info.hr'),
     src('Hrvatske ceste and Autocesta Zagreb - Macelj, through promet-info.hr, updated every 5 to 10 minutes', 'Otvorena dozvola', undefined, 'https://www.promet-info.hr'),
@@ -112,6 +119,7 @@ export const COVERAGE: Country[] = [
     place('A22 Brenner motorway', 2, 2, [46.07, 11.12]), place('Turin', 2, 0, [45.07, 7.69]),
   ], sources: [src("Autostrada del Brennero A22, Open Data Hub", 'CC0 1.0', ['A22 Brenner motorway']), src('5T Torino', undefined, ['Turin'])] },
   { name: 'Jamaica', places: [place('Whole country', 2, 2, 'Jamaica')], sources: [src('Provided by the National Works Agency, with data of Waze')] },
+  { name: 'Latvia', places: [place('State roads', 0, 1, 'Latvia', 'Closed roads, accidents and obstacles')], sources: [src('transportdata.gov.lv, National Access Point for Transport Sector Information', 'CC0 1.0', undefined, 'https://www.transportdata.gov.lv')] },
   { name: 'Lithuania', places: [place('Whole country', 2, 2, 'Lithuania')], sources: [src('Via Lietuva, eismoinfo.lt', undefined, undefined, 'https://eismoinfo.lt')] },
   { name: 'Luxembourg', places: [place('Motorways', 2, 2, 'Luxembourg')], sources: [src('Administration des ponts et chaussées (CITA), data.public.lu', undefined, undefined, 'https://data.public.lu')] },
   { name: 'Netherlands', places: [place('Whole country', 2, 2, 'Netherlands')], sources: [src('Nationaal Dataportaal Wegverkeer (NDW)')] },
@@ -133,23 +141,24 @@ export const COVERAGE: Country[] = [
   ] },
   { name: 'Sweden', places: [place('State roads', 0, 2, 'Sweden'), place('Stockholm', 2, 2, [59.33, 18.07]), place('Gothenburg', 2, 2, [57.71, 11.97])], sources: [src('Trafikverket', 'CC0 1.0')] },
   { name: 'Switzerland', places: [place('Motorways', 2, 2, 'Switzerland')], sources: [src('Data source: Federal Roads Office (FEDRO) Traffic Data Platform (TDP).')] },
-  { name: 'Taiwan', places: [place('Taipei', 2, 2, [25.04, 121.55])], sources: [src('Taipei City Government, data.taipei', undefined, undefined, 'https://data.taipei')] },
-  { name: 'United Kingdom', places: [place('London', 1, 2, [51.51, -0.13]), place('West Midlands', 2, 0, [52.48, -1.9])], sources: [
+  { name: 'Taiwan', places: [place('Provincial roads', 2, 0, 'Taiwan'), place('Taipei', 2, 2, [25.04, 121.55])], sources: [src('Highway Bureau, MOTC (交通部公路局)', 'Open Government Data License - Taiwan 1.0', ['Provincial roads'], 'https://thbapp.thb.gov.tw/opendata/'), src('Taipei City Government, data.taipei', undefined, ['Taipei'], 'https://data.taipei')] },
+  { name: 'United Kingdom', places: [place('Motorways of England', 2, 2, [52.6, -1.2]), place('London', 1, 2, [51.51, -0.13]), place('West Midlands', 2, 0, [52.48, -1.9])], sources: [
     src('Powered by TfL Open Data. Contains OS data © Crown copyright and database rights 2016 and Geomni UK Map data © and database rights 2019.', undefined, ['London'], 'https://tfl.gov.uk/info-for/open-data-users/'),
+    src('Powered by National Highways’ Transport Data Feeds', undefined, ['Motorways of England'], 'https://nationalhighways.co.uk'),
     src('Transport for West Midlands, with data of Waze', undefined, ['West Midlands']),
   ] },
   { name: 'United States', places: [
-    state('New York', 2, 2), state('Ohio', 2, 2), state('Washington', 2, 2), state('Texas', 2, 1), state('Arizona', 1, 2),
+    state('California', 2, 2), state('Iowa', 2, 2), state('New York', 2, 2), state('Ohio', 2, 2), state('Washington', 2, 2), state('Texas', 2, 1), state('Arizona', 1, 2),
     place('Philadelphia area', 2, 2, [39.95, -75.17]), place('Raleigh', 2, 2, [35.78, -78.64]), place('Virginia Beach', 2, 1, [36.85, -75.98]),
     place('Detroit area', 2, 0, [42.33, -83.05]), place('Germantown, Tennessee', 2, 0, [35.09, -89.81]),
-    ...works('United States', ['California', 'Colorado', 'Georgia', 'Iowa', 'North Carolina', 'Utah', 'Wisconsin', ...WORK_ZONES].sort()),
+    ...works('United States', ['Colorado', 'Georgia', 'North Carolina', 'Utah', 'Wisconsin', ...WORK_ZONES].sort()),
     state('Oregon', 0, 0, 'Incident warnings only. Jams are missing on purpose: to get its live speeds, a developer has to pay for the defence and the damages when the state is sued over the use of its data, with no upper limit.'), state('Delaware', 0, 0, 'Connected, but had nothing to report when we checked'), state('Florida', 0, 0, 'Connected, but had nothing to report when we checked'),
     state('Virginia', 0, 0, "Missing on purpose. The state shares its data for free, but its agreement holds the developer liable for third-party claims, with no upper limit. That is more than a free app can sign."),
   ], sources: [
     src('Provided by city, county and state authorities, with data of Waze', undefined, ['New York', 'Texas', 'Arizona', 'Philadelphia area', 'Virginia Beach', 'Detroit area', 'Germantown, Tennessee']),
     src('Montgomery County GIS and Waze for Cities', undefined, ['Philadelphia area']),
     src('Provided by North Carolina State University, with data of Waze', undefined, ['Raleigh']),
-    src('Ohio DOT, ohgo.com', undefined, ['Ohio'], 'https://www.ohgo.com'), src('Washington State DOT', undefined, ['Washington']), src('Caltrans', undefined, ['California']), src('Colorado DOT, cotrip.org', undefined, ['Colorado'], 'https://www.cotrip.org'),
+    src('Ohio DOT, ohgo.com', undefined, ['Ohio'], 'https://www.ohgo.com'), src('Washington State DOT', undefined, ['Washington']), src('Caltrans, with its Performance Measurement System (PeMS)', undefined, ['California']), src('Colorado DOT, cotrip.org', undefined, ['Colorado'], 'https://www.cotrip.org'),
     src('Georgia DOT', undefined, ['Georgia']), src('Iowa DOT', 'CC BY 4.0', ['Iowa']), src('North Carolina DOT', undefined, ['North Carolina']), src('Oregon DOT, tripcheck.com', undefined, ['Oregon'], 'https://tripcheck.com'),
     src('UDOT', undefined, ['Utah']), src('Wisconsin DOT', undefined, ['Wisconsin']), src("Work zone data (WZDx) of the state's department of transportation", undefined, [...WORK_ZONES, 'Delaware', 'Florida', 'Washington']),
   ] },

@@ -55,12 +55,12 @@ Relay adapts the data of these providers:
 
 | Country | Providers and licences |
 |---|---|
-| Australia | Transport for NSW, CC BY 4.0<br>Main Roads Western Australia<br>New South Wales, Queensland and Victoria: data provided by Waze |
+| Australia | Transport for NSW, CC BY 4.0<br>Main Roads Western Australia<br>Transport Victoria: motorways CC BY 4.0, streets [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), adapted<br>Transport Canberra and City Services, CC BY 4.0, adapted<br>New South Wales, Queensland and Victoria: data provided by Waze |
 | Austria | ASFINAG, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with additions of ASFINAG, adapted<br>Stadt Wien, data.wien.gv.at, CC BY 4.0 |
 | Belgium | Vlaams Verkeerscentrum, Meten in Vlaanderen<br>Brussels Mobility, data.mobility.brussels |
 | Brazil | Prefeitura de Niterói, with data of Waze |
-| Canada | DriveBC, Open Government Licence - British Columbia<br>511 Alberta<br>511 New Brunswick<br>Ministère des Transports et de la Mobilité durable du Québec, CC BY 4.0<br>Ville de Montréal, CC BY 4.0<br>Contains information licensed under the Open Government Licence - Ontario (Ontario 511, 511on.ca) and the Open Government Licence - Toronto |
-| Costa Rica | Provided by the Comisión Nacional de Emergencias, with data of Waze |
+| Canada | DriveBC, Open Government Licence - British Columbia<br>511 Alberta<br>511 New Brunswick<br>Ministère des Transports et de la Mobilité durable du Québec, CC BY 4.0<br>Ville de Montréal, CC BY 4.0<br>Contains information licensed under the Open Government Licence - Ontario (Ontario 511, 511on.ca), the Open Government Licence - Toronto and the Open Government Licence - City of Calgary<br>City of Winnipeg. Contains information licensed under the Open Government Licence - Canada |
+| Costa Rica | Provided by the Comisión Nacional de Emergencias, with data of Waze, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), adapted |
 | Croatia | Hrvatske autoceste<br>Hrvatske ceste and Autocesta Zagreb - Macelj, Open Licence of the Republic of Croatia ([Otvorena dozvola](https://data.gov.hr/otvorena-dozvola))<br>All through [promet-info.hr](https://www.promet-info.hr), adapted, updated every 5 to 10 minutes |
 | Cyprus | Public Works Department and Waze reports, traffic4cyprus.org.cy, fixcyprus.cy, CC BY 4.0 |
 | Czechia | City of Brno, data.brno.cz, with data of Waze, CC BY 4.0 |
@@ -73,6 +73,7 @@ Relay adapts the data of these providers:
 | Iceland | Vegagerðin, the Icelandic Road and Coastal Administration |
 | Italy | Autostrada del Brennero A22, Open Data Hub, CC0<br>5T Torino |
 | Jamaica | Provided by the National Works Agency, with data of Waze |
+| Latvia | transportdata.gov.lv, National Access Point for Transport Sector Information, CC0 |
 | Lithuania | Via Lietuva, eismoinfo.lt |
 | Luxembourg | Administration des ponts et chaussées (CITA), data.public.lu |
 | Netherlands | Nationaal Dataportaal Wegverkeer (NDW) |
@@ -84,9 +85,9 @@ Relay adapts the data of these providers:
 | Spain | Dirección General de Tráfico, Open Data Euskadi, Ajuntament de Barcelona, Ajuntament de València, Ayuntamiento de Madrid, CC BY 4.0<br>Servei Català de Trànsit, Generalitat de Catalunya<br>Ayuntamiento de Zaragoza<br>Concello de Vigo |
 | Sweden | Trafikverket, CC0 |
 | Switzerland | Data source: Federal Roads Office (FEDRO) Traffic Data Platform (TDP). |
-| Taiwan | Taipei City Government, data.taipei |
-| United Kingdom | Powered by TfL Open Data. Contains OS data © Crown copyright and database rights 2016 and Geomni UK Map data © and database rights 2019.<br>West Midlands: Transport for West Midlands with data of Waze |
-| United States | Work zones (WZDx) of the departments of transportation of Delaware, Florida, Idaho, Indiana, Kansas, Kentucky, Louisiana, Maine, Maryland, Minnesota, Mississippi, Missouri, New Hampshire, North Dakota, South Dakota, Vermont and Washington<br>Caltrans<br>UDOT<br>Iowa DOT, CC BY 4.0<br>Colorado DOT, cotrip.org<br>Georgia DOT<br>North Carolina DOT<br>Ohio DOT, ohgo.com<br>Oregon DOT, tripcheck.com<br>Washington State DOT<br>Wisconsin DOT<br>Provided by city, county and state authorities, with data of Waze: Arizona, New York, Texas, Pennsylvania, Detroit MI, Germantown TN and Virginia Beach VA<br>Montgomery County GIS and Waze for Cities: Philadelphia area<br>Provided by North Carolina State University, with data of Waze: Raleigh NC |
+| Taiwan | Highway Bureau, MOTC (交通部公路局), [Open Government Data License, version 1.0](https://data.gov.tw/license), adapted<br>Taipei City Government, data.taipei |
+| United Kingdom | Powered by National Highways’ Transport Data Feeds<br>Powered by TfL Open Data. Contains OS data © Crown copyright and database rights 2016 and Geomni UK Map data © and database rights 2019.<br>West Midlands: Transport for West Midlands with data of Waze |
+| United States | Work zones (WZDx) of the departments of transportation of Delaware, Florida, Idaho, Indiana, Kansas, Kentucky, Louisiana, Maine, Maryland, Minnesota, Mississippi, Missouri, New Hampshire, North Dakota, South Dakota, Vermont and Washington<br>Caltrans, with its Performance Measurement System (PeMS)<br>UDOT<br>Iowa DOT, CC BY 4.0<br>Colorado DOT, cotrip.org<br>Georgia DOT<br>North Carolina DOT<br>Ohio DOT, ohgo.com<br>Oregon DOT, tripcheck.com<br>Washington State DOT<br>Wisconsin DOT<br>Provided by city, county and state authorities, with data of Waze: Arizona, New York, Texas, Pennsylvania, Detroit MI, Germantown TN and Virginia Beach VA<br>Montgomery County GIS and Waze for Cities: Philadelphia area<br>Provided by North Carolina State University, with data of Waze: Raleigh NC |
 
 Some positions: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, ODbL.
 
@@ -104,6 +105,8 @@ Where no licence is named, the publisher's own terms apply.
 [Datenlizenz Deutschland Zero 2.0](https://www.govdata.de/dl-de/zero-2-0) ·
 [Licence Ouverte 2.0](https://www.etalab.gouv.fr/licence-ouverte-open-licence/) ·
 [OGL British Columbia](https://www2.gov.bc.ca/gov/content/data/open-data/open-government-licence-bc) ·
+[OGL Canada](https://open.canada.ca/en/open-government-licence-canada) ·
+[OGL City of Calgary](https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa) ·
 [OGL Ontario](https://www.ontario.ca/page/open-government-licence-ontario) ·
 [OGL Toronto](https://open.toronto.ca/open-data-licence/)
 

@@ -87,6 +87,7 @@ Coverage depends on the source. Some report every main street, others only motor
 | **Iceland** | – | ✅ |
 | **Italy:** A22 Brenner motorway | ✅ | ✅ |
 | **Italy:** Turin | ✅ | – |
+| **Latvia:** state roads (closed roads, accidents, obstacles) | – | 🟡 |
 | **Lithuania** | ✅ | ✅ |
 | **Luxembourg:** motorways | ✅ | ✅ |
 | **Netherlands** | ✅ | ✅ |
@@ -99,6 +100,7 @@ Coverage depends on the source. Some report every main street, others only motor
 | **Sweden:** Stockholm, Gothenburg | ✅ | ✅ |
 | **Sweden:** other state roads | – | ✅ |
 | **Switzerland:** motorways | ✅ | ✅ |
+| **United Kingdom:** motorways of England | ✅ | ✅ |
 | **United Kingdom:** London | 🟡 | ✅ |
 | **United Kingdom:** West Midlands | ✅ | – |
 
@@ -109,14 +111,16 @@ Loire-Atlantique in France has warnings only, without jams or works.
 | Place | Jams | Works and closures |
 |---|:-:|:-:|
 | **Brazil:** Niterói | ✅ | ✅ |
+| **Canada:** Calgary | ✅ | ✅ |
+| **Canada:** Winnipeg | ✅ | – |
 | **Canada:** Alberta, British Columbia, New Brunswick, Ontario, Quebec with Montreal | – | ✅ |
 | **Costa Rica** | ✅ | ✅ |
 | **Jamaica** | ✅ | ✅ |
-| **USA:** New York State, Ohio, Philadelphia area, Raleigh, Washington State | ✅ | ✅ |
+| **USA:** California, Iowa, New York State, Ohio, Philadelphia area, Raleigh, Washington State | ✅ | ✅ |
 | **USA:** Texas, Virginia Beach | ✅ | 🟡 |
 | **USA:** Detroit area, Germantown (Tennessee) | ✅ | – |
 | **USA:** Arizona | 🟡 | ✅ |
-| **USA:** California, Colorado, Georgia, Idaho, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Minnesota, Mississippi, Missouri, New Hampshire, North Carolina, North Dakota, South Dakota, Utah, Vermont, Wisconsin | – | ✅ |
+| **USA:** Colorado, Georgia, Idaho, Indiana, Kansas, Kentucky, Louisiana, Maine, Maryland, Minnesota, Mississippi, Missouri, New Hampshire, North Carolina, North Dakota, South Dakota, Utah, Vermont, Wisconsin | – | ✅ |
 
 Oregon has incident warnings only. Its live speeds are missing on purpose, for the same reason as Virginia: whoever signs up for them has to pay for the defence and the damages when the state is sued over the use of its data, with no upper limit. Delaware and Florida are connected, but had nothing to report when we checked.
 
@@ -126,11 +130,14 @@ Virginia is missing on purpose, apart from Virginia Beach. The state shares its 
 
 | Place | Jams | Works and closures |
 |---|:-:|:-:|
-| **Australia:** eastern states | 🟡 | ✅ |
+| **Australia:** Victoria (motorways, streets of Melbourne and the larger towns) | ✅ | ✅ |
+| **Australia:** Canberra | ✅ | – |
+| **Australia:** New South Wales, Queensland | 🟡 | ✅ |
 | **Australia:** Western Australia | – | ✅ |
 | **Hong Kong** | ✅ | – |
 | **New Zealand:** Auckland, Wellington | ✅ | ✅ |
 | **New Zealand:** other state highways | – | ✅ |
 | **Singapore** | ✅ | ✅ |
 | **South Korea** | ✅ | – |
+| **Taiwan:** provincial roads | ✅ | – |
 | **Taiwan:** Taipei | ✅ | ✅ |
