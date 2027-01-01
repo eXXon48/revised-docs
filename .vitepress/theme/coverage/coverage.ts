@@ -143,7 +143,7 @@ export const COVERAGE: Country[] = [
     place('Philadelphia area', 2, 2, [39.95, -75.17]), place('Raleigh', 2, 2, [35.78, -78.64]), place('Virginia Beach', 2, 1, [36.85, -75.98]),
     place('Detroit area', 2, 0, [42.33, -83.05]), place('Germantown, Tennessee', 2, 0, [35.09, -89.81]),
     ...works('United States', ['California', 'Colorado', 'Georgia', 'Iowa', 'North Carolina', 'Utah', 'Wisconsin', ...WORK_ZONES].sort()),
-    state('Oregon', 0, 0, 'Incident warnings only'), state('Delaware', 0, 0, 'Connected, but had nothing to report when we checked'), state('Florida', 0, 0, 'Connected, but had nothing to report when we checked'),
+    state('Oregon', 0, 0, 'Incident warnings only. Jams are missing on purpose: to get its live speeds, a developer has to pay for the defence and the damages when the state is sued over the use of its data, with no upper limit.'), state('Delaware', 0, 0, 'Connected, but had nothing to report when we checked'), state('Florida', 0, 0, 'Connected, but had nothing to report when we checked'),
     state('Virginia', 0, 0, "Missing on purpose. The state shares its data for free, but its agreement holds the developer liable for third-party claims, with no upper limit. That is more than a free app can sign."),
   ], sources: [
     src('Provided by city, county and state authorities, with data of Waze', undefined, ['New York', 'Texas', 'Arizona', 'Philadelphia area', 'Virginia Beach', 'Detroit area', 'Germantown, Tennessee']),

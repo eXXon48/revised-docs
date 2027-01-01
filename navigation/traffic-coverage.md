@@ -118,7 +118,7 @@ Loire-Atlantique in France has warnings only, without jams or works.
 | **USA:** Arizona | 🟡 | ✅ |
 | **USA:** California, Colorado, Georgia, Idaho, Indiana, Iowa, Kansas, Kentucky, Louisiana, Maine, Maryland, Minnesota, Mississippi, Missouri, New Hampshire, North Carolina, North Dakota, South Dakota, Utah, Vermont, Wisconsin | – | ✅ |
 
-Oregon has incident warnings only. Delaware and Florida are connected, but had nothing to report when we checked.
+Oregon has incident warnings only. Its live speeds are missing on purpose, for the same reason as Virginia: whoever signs up for them has to pay for the defence and the damages when the state is sued over the use of its data, with no upper limit. Delaware and Florida are connected, but had nothing to report when we checked.
 
 Virginia is missing on purpose, apart from Virginia Beach. The state shares its traffic data for free, but its agreement holds the developer liable, with no upper limit, for third-party claims over an alleged breach, and leaves disputes to the courts of Virginia. That is more than a free app can sign.
 
