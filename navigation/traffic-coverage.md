@@ -141,3 +141,4 @@ Virginia is missing on purpose, apart from Virginia Beach. The state shares its 
 | **South Korea** | ✅ | – |
 | **Taiwan:** provincial roads | ✅ | – |
 | **Taiwan:** Taipei | ✅ | ✅ |
+| **Thailand** | 🟡 | ✅ |
