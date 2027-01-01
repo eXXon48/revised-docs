@@ -38,7 +38,7 @@ export const LICENCES = {
 } as const
 export type Licence = keyof typeof LICENCES
 
-const DL_BY = 'Datenlizenz Deutschland Namensnennung 2.0', WAZE = 'Reports of Waze drivers'
+const DL_BY = 'Datenlizenz Deutschland Namensnennung 2.0'
 const place = (name: string, jams: Amount, works: Amount, at: Place['at'], note?: string): Place => ({ name, jams, works, at, ...(note && { note }) })
 const src = (by: string, licence?: Licence, places?: string[], url?: string): Source => ({ by, ...(licence && { licence }), ...(places && { places }), ...(url && { url }) })
 const state = (name: string, jams: Amount, works: Amount, note?: string) => place(name, jams, works, `United States/${name}`, note)
@@ -51,7 +51,7 @@ export const COVERAGE: Country[] = [
     place('Western Australia', 0, 2, 'Australia/Western Australia'),
   ], sources: [
     src('Transport for NSW', 'CC BY 4.0', ['New South Wales']), src('Main Roads Western Australia', undefined, ['Western Australia']),
-    src(WAZE, undefined, ['New South Wales', 'Queensland', 'Victoria']),
+    src('Data provided by Waze', undefined, ['New South Wales', 'Queensland', 'Victoria']),
   ] },
   { name: 'Austria', radio: { stations: 'Hitradio Ö3, FM4, Radio Steiermark, Radio Wien', table: 'The Location Code has been provided by ASFINAG' }, places: [
     place('Motorways', 2, 2, 'Austria'), place('Vienna', 0, 2, [48.21, 16.37]),
@@ -70,7 +70,7 @@ export const COVERAGE: Country[] = [
     src('Toronto: contains information licensed under the Open Government Licence - Toronto', 'Open Government Licence - Toronto', ['Ontario']),
     src('Ministère des Transports et de la Mobilité durable du Québec', 'CC BY 4.0', ['Quebec']), src('Ville de Montréal', 'CC BY 4.0', ['Quebec']),
   ] },
-  { name: 'Costa Rica', places: [place('Whole country', 2, 2, 'Costa Rica')], sources: [src(WAZE)] },
+  { name: 'Costa Rica', places: [place('Whole country', 2, 2, 'Costa Rica')], sources: [src('Provided by the Comisión Nacional de Emergencias, with data of Waze')] },
   { name: 'Croatia', places: [place('Motorways and state roads', 2, 2, 'Croatia')], sources: [
     src('Hrvatske autoceste, through promet-info.hr', undefined, undefined, 'https://www.promet-info.hr'),
     src('Hrvatske ceste and Autocesta Zagreb - Macelj, through promet-info.hr, updated every 5 to 10 minutes', 'Otvorena dozvola', undefined, 'https://www.promet-info.hr'),
@@ -111,7 +111,7 @@ export const COVERAGE: Country[] = [
   { name: 'Italy', radio: { stations: 'Rai Radio 2, Rai Radio 3', table: 'Location database of the Ministero delle Infrastrutture e dei Trasporti, adapted' }, places: [
     place('A22 Brenner motorway', 2, 2, [46.07, 11.12]), place('Turin', 2, 0, [45.07, 7.69]),
   ], sources: [src("Autostrada del Brennero A22, Open Data Hub", 'CC0 1.0', ['A22 Brenner motorway']), src('5T Torino', undefined, ['Turin'])] },
-  { name: 'Jamaica', places: [place('Whole country', 2, 2, 'Jamaica')], sources: [src(WAZE)] },
+  { name: 'Jamaica', places: [place('Whole country', 2, 2, 'Jamaica')], sources: [src('Provided by the National Works Agency, with data of Waze')] },
   { name: 'Lithuania', places: [place('Whole country', 2, 2, 'Lithuania')], sources: [src('Via Lietuva, eismoinfo.lt', undefined, undefined, 'https://eismoinfo.lt')] },
   { name: 'Luxembourg', places: [place('Motorways', 2, 2, 'Luxembourg')], sources: [src('Administration des ponts et chaussées (CITA), data.public.lu', undefined, undefined, 'https://data.public.lu')] },
   { name: 'Netherlands', places: [place('Whole country', 2, 2, 'Netherlands')], sources: [src('Nationaal Dataportaal Wegverkeer (NDW)')] },
@@ -146,7 +146,9 @@ export const COVERAGE: Country[] = [
     state('Oregon', 0, 0, 'Incident warnings only'), state('Delaware', 0, 0, 'Connected, but had nothing to report when we checked'), state('Florida', 0, 0, 'Connected, but had nothing to report when we checked'),
     state('Virginia', 0, 0, "Missing on purpose. The state shares its data for free, but its agreement holds the developer liable for third-party claims, with no upper limit. That is more than a free app can sign."),
   ], sources: [
-    src(WAZE, undefined, ['New York', 'Texas', 'Arizona', 'Philadelphia area', 'Raleigh', 'Virginia Beach', 'Detroit area', 'Germantown, Tennessee']),
+    src('Provided by city, county and state authorities, with data of Waze', undefined, ['New York', 'Texas', 'Arizona', 'Philadelphia area', 'Virginia Beach', 'Detroit area', 'Germantown, Tennessee']),
+    src('Montgomery County GIS and Waze for Cities', undefined, ['Philadelphia area']),
+    src('Provided by North Carolina State University, with data of Waze', undefined, ['Raleigh']),
     src('Ohio DOT, ohgo.com', undefined, ['Ohio'], 'https://www.ohgo.com'), src('Washington State DOT', undefined, ['Washington']), src('Caltrans', undefined, ['California']), src('Colorado DOT, cotrip.org', undefined, ['Colorado'], 'https://www.cotrip.org'),
     src('Georgia DOT', undefined, ['Georgia']), src('Iowa DOT', 'CC BY 4.0', ['Iowa']), src('North Carolina DOT', undefined, ['North Carolina']), src('Oregon DOT, tripcheck.com', undefined, ['Oregon'], 'https://tripcheck.com'),
     src('UDOT', undefined, ['Utah']), src('Wisconsin DOT', undefined, ['Wisconsin']), src("Work zone data (WZDx) of the state's department of transportation", undefined, [...WORK_ZONES, 'Delaware', 'Florida', 'Washington']),

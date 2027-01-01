@@ -55,12 +55,12 @@ Relay adapts the data of these providers:
 
 | Country | Providers and licences |
 |---|---|
-| Australia | Transport for NSW, CC BY 4.0<br>Main Roads Western Australia<br>Reports of Waze drivers |
+| Australia | Transport for NSW, CC BY 4.0<br>Main Roads Western Australia<br>New South Wales, Queensland and Victoria: data provided by Waze |
 | Austria | ASFINAG, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with additions of ASFINAG, adapted<br>Stadt Wien, data.wien.gv.at, CC BY 4.0 |
 | Belgium | Vlaams Verkeerscentrum, Meten in Vlaanderen<br>Brussels Mobility, data.mobility.brussels |
 | Brazil | Prefeitura de Niterói, with data of Waze |
 | Canada | DriveBC, Open Government Licence - British Columbia<br>511 Alberta<br>511 New Brunswick<br>Ministère des Transports et de la Mobilité durable du Québec, CC BY 4.0<br>Ville de Montréal, CC BY 4.0<br>Contains information licensed under the Open Government Licence - Ontario (Ontario 511, 511on.ca) and the Open Government Licence - Toronto |
-| Costa Rica and Jamaica | Reports of Waze drivers |
+| Costa Rica | Provided by the Comisión Nacional de Emergencias, with data of Waze |
 | Croatia | Hrvatske autoceste<br>Hrvatske ceste and Autocesta Zagreb - Macelj, Open Licence of the Republic of Croatia ([Otvorena dozvola](https://data.gov.hr/otvorena-dozvola))<br>All through [promet-info.hr](https://www.promet-info.hr), adapted, updated every 5 to 10 minutes |
 | Cyprus | Public Works Department and Waze reports, traffic4cyprus.org.cy, fixcyprus.cy, CC BY 4.0 |
 | Czechia | City of Brno, data.brno.cz, with data of Waze, CC BY 4.0 |
@@ -72,6 +72,7 @@ Relay adapts the data of these providers:
 | Hong Kong | Transport Department, data.gov.hk |
 | Iceland | Vegagerðin, the Icelandic Road and Coastal Administration |
 | Italy | Autostrada del Brennero A22, Open Data Hub, CC0<br>5T Torino |
+| Jamaica | Provided by the National Works Agency, with data of Waze |
 | Lithuania | Via Lietuva, eismoinfo.lt |
 | Luxembourg | Administration des ponts et chaussées (CITA), data.public.lu |
 | Netherlands | Nationaal Dataportaal Wegverkeer (NDW) |
@@ -85,7 +86,7 @@ Relay adapts the data of these providers:
 | Switzerland | Data source: Federal Roads Office (FEDRO) Traffic Data Platform (TDP). |
 | Taiwan | Taipei City Government, data.taipei |
 | United Kingdom | Powered by TfL Open Data. Contains OS data © Crown copyright and database rights 2016 and Geomni UK Map data © and database rights 2019.<br>West Midlands: Transport for West Midlands with data of Waze |
-| United States | Work zones (WZDx) of the departments of transportation of Delaware, Florida, Idaho, Indiana, Kansas, Kentucky, Louisiana, Maine, Maryland, Minnesota, Mississippi, Missouri, New Hampshire, North Dakota, South Dakota, Vermont and Washington<br>Caltrans<br>UDOT<br>Iowa DOT, CC BY 4.0<br>Colorado DOT, cotrip.org<br>Georgia DOT<br>North Carolina DOT<br>Ohio DOT, ohgo.com<br>Oregon DOT, tripcheck.com<br>Washington State DOT<br>Wisconsin DOT<br>Reports of Waze drivers in Arizona, New York, Texas, Pennsylvania, Detroit MI, Germantown TN, Raleigh NC and Virginia Beach VA |
+| United States | Work zones (WZDx) of the departments of transportation of Delaware, Florida, Idaho, Indiana, Kansas, Kentucky, Louisiana, Maine, Maryland, Minnesota, Mississippi, Missouri, New Hampshire, North Dakota, South Dakota, Vermont and Washington<br>Caltrans<br>UDOT<br>Iowa DOT, CC BY 4.0<br>Colorado DOT, cotrip.org<br>Georgia DOT<br>North Carolina DOT<br>Ohio DOT, ohgo.com<br>Oregon DOT, tripcheck.com<br>Washington State DOT<br>Wisconsin DOT<br>Provided by city, county and state authorities, with data of Waze: Arizona, New York, Texas, Pennsylvania, Detroit MI, Germantown TN and Virginia Beach VA<br>Montgomery County GIS and Waze for Cities: Philadelphia area<br>Provided by North Carolina State University, with data of Waze: Raleigh NC |
 
 Some positions: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, ODbL.
 
