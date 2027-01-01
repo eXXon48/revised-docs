@@ -1,6 +1,6 @@
 <template>
-  <div ref="box" class="cmap" :class="{ grab }">
-    <svg :width="w" :height="h" role="img" aria-label="World map of live traffic. The tables below have the same content."
+  <div ref="box" class="cmap" :class="{ grab, alone }">
+    <svg :width="w" :height="h" role="img" :aria-label="`World map of live traffic.${same}`"
       @pointerdown="down" @pointermove="move" @pointerup="up" @pointercancel="up" @pointerleave="tip = null" @wheel="wheel" @click="click">
       <g :transform="`translate(${ox} ${oy}) scale(${k})`">
         <path v-for="s in shapes" :key="s.key" :d="s.d" :data-key="s.key" :class="[s.level, { off: s.off }]" />
@@ -12,7 +12,7 @@
       </g>
     </svg>
     <div v-if="tip" class="ctip" :style="{ left: `${tip.x}px`, top: `${tip.y}px` }"><b>{{ tip.title }}</b><br>{{ tip.text }}</div>
-    <p v-if="failed" class="cfail">The map could not be loaded. The tables below have the same content.</p>
+    <p v-if="failed" class="cfail">The map could not be loaded.{{ same }}</p>
     <div class="tzoom">
       <button type="button" aria-label="Zoom in" @click="zoom(1.6)">+</button>
       <button type="button" aria-label="Zoom out" @click="zoom(1 / 1.6)">−</button>
@@ -25,7 +25,8 @@ import { computed, onBeforeUnmount, onMounted, ref, shallowRef } from 'vue';
 import { COVERAGE, NOT_OFFERED, countryOfShape, levelOf, project, shapeLevel, type Level } from './coverage';
 
 type Shape = { key: string; d: string; level: Level; off: boolean };
-const props = defineProps<{ selected: string }>();
+const props = defineProps<{ selected: string; /** in a frame of another page, with nothing else around it */ alone?: boolean }>();
+const same = props.alone ? '' : ' The tables below have the same content.';
 const emit = defineEmits<{ select: [key: string]; loaded: [keys: string[]] }>();
 
 const TEXT: Record<Level, string> = { jams: 'Jams on the map', signs: 'Reports and roadworks', radio: 'Traffic by radio', none: 'Maps only' };
@@ -82,6 +83,8 @@ function zoom(by: number, cx = w.value / 2, cy = h.value / 2) {
   k.value = to;
 }
 function wheel(e: WheelEvent) {
+  // in a frame the plain wheel scrolls the page around it
+  if (props.alone && !e.ctrlKey && !e.metaKey) return;
   // some browsers count in lines; at the ends of the zoom the page scrolls on
   const was = k.value, by = e.deltaY * (e.deltaMode ? 33 : 1);
   zoom(Math.exp(-Math.max(-200, Math.min(200, by)) / 300), ...at(e));
@@ -98,7 +101,7 @@ function move(e: PointerEvent) {
   const now = at(e), was = fingers.get(e.pointerId);
   if (!was) {
     const key = e.pointerType === 'mouse' && keyOf(e);
-    tip.value = key ? { x: Math.min(now[0] + 12, w.value - 190), y: now[1] + 14, title: title(key), text: textOf(key) } : null;
+    tell(key || '', now);
     return;
   }
   tip.value = null;
@@ -120,6 +123,9 @@ function up(e: PointerEvent) {
   fingers.delete(e.pointerId);
   if (!fingers.size) grab.value = false;
 }
+function tell(key: string, [x, y]: [number, number]) {
+  tip.value = key ? { x: Math.max(4, Math.min(x + 12, w.value - 190)), y: y > h.value - 80 ? y - 64 : y + 14, title: title(key), text: textOf(key) } : null;
+}
 const keyOf = (e: Event) => (e.target as Element).closest<HTMLElement>('[data-key]')?.getAttribute('data-key') ?? '';
 function textOf(key: string) {
   if (NOT_OFFERED.includes(countryOfShape(key))) return 'Not offered';
@@ -127,7 +133,10 @@ function textOf(key: string) {
 }
 function click(e: MouseEvent) {
   const key = keyOf(e);
-  if (moved <= 5 && key) emit('select', key);
+  if (moved > 5) return;
+  // a finger does not hover, and alone there is no text below to open
+  if (props.alone) tell(key, at(e));
+  else if (key) emit('select', key);
 }
 
 let watcher: ResizeObserver | undefined;

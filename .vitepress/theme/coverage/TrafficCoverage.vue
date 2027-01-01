@@ -1,6 +1,6 @@
 <template>
-  <div class="cov">
-    <div class="bar">
+  <div class="cov" :class="{ alone }">
+    <div v-if="!alone" class="bar">
       <form role="search" @submit.prevent="search">
         <input v-model="q" type="search" list="coverage-places" placeholder="Country, state or city" aria-label="Find a country, state or city" autocomplete="off" @change="search">
         <datalist id="coverage-places"><option v-for="n in names.keys()" :key="n" :value="n" /></datalist>
@@ -9,7 +9,7 @@
     </div>
     <p v-if="missed" class="soft" role="status">Nothing found for “{{ missed }}”.</p>
 
-    <CoverageMap ref="map" :selected="selected" @select="selected = $event" @loaded="shapes = $event" />
+    <CoverageMap ref="map" :alone="alone" :selected="selected" @select="selected = $event" @loaded="shapes = $event" />
     <ul class="legend">
       <li><i class="jams" />Jams on the map</li>
       <li><i class="signs" />Reports and roadworks</li>
@@ -18,7 +18,7 @@
       <li><i class="off" />Not offered</li>
     </ul>
 
-    <section class="panel" aria-live="polite">
+    <section v-if="!alone" class="panel" aria-live="polite">
       <p v-if="!now" class="soft">Pick a country, a state or a dot on the map, or search for a name. Zoom with the wheel, two fingers or the buttons.</p>
       <template v-else>
         <div class="title">{{ now.title }} <button v-if="now.part" type="button" class="link" @click="selected = now.country">Show all: {{ now.country }}</button></div>
@@ -71,9 +71,16 @@
 </template>
 
 <script setup lang="ts">
-import { computed, ref } from 'vue';
+import { computed, onMounted, ref } from 'vue';
 import CoverageMap from './CoverageMap.vue';
 import { COVERAGE, LICENCES, info } from './coverage';
+
+/** Only the map and its legend, for a frame on another site: `?theme=light` or `?theme=dark` is the theme of that site. */
+const props = defineProps<{ alone?: boolean }>();
+onMounted(() => {
+  const theme = props.alone && new URLSearchParams(location.search).get('theme');
+  if (theme) document.documentElement.classList.toggle('dark', theme === 'dark');
+});
 
 const REGIONS = ['World', 'Europe', 'Americas', 'Asia and Pacific'] as const;
 const JAMS = ['no data', 'single reports, as signs', 'slow roads coloured on the map'], WORKS = ['no data', 'closed roads only', 'signs on the map'];
@@ -136,4 +143,10 @@ function pick(key: string) { selected.value = key; map.value?.find(key); }
 .cov dl { margin: 4px 0 8px; } .cov dt { font-weight: 500; } .cov dd { margin: 0; }
 .cov .by { margin: 4px 0 8px; padding-left: 18px; } .cov .by li { margin: 2px 0; }
 .cov .credit { font-size: 13px; }
+.cov.alone { display: grid; grid-template: 1fr auto auto / 1fr; height: 100vh; margin: 0; background: var(--cov-sea); }
+.cov.alone .cmap { height: auto; min-height: 0; border: 0; border-radius: 0; }
+.cmap.alone svg { position: absolute; touch-action: pan-y; }
+.cov.alone .legend, .cov.alone .credit { margin: 0; padding: 10px 14px; }
+.cov.alone .credit { padding-top: 0; font-size: 12px; }
+.cov.alone .credit a { text-decoration: underline; }
 </style>
